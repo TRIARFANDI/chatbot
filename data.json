@@ -1,0 +1,22 @@
+[
+  {
+    "patterns": ["halo", "hai", "selamat pagi", "selamat siang"],
+    "response": "Halo! Selamat datang di layanan desa kami. Ada yang bisa saya bantu?"
+  },
+  {
+    "patterns": ["layanan", "apa saja layanan", "layanan desa"],
+    "response": "Kami menyediakan layanan: KTP, KK, surat domisili, dan pengantar nikah."
+  },
+  {
+    "patterns": ["kontak", "nomor desa", "hubungi"],
+    "response": "Silakan hubungi kami di nomor 08123456789"
+  },
+  {
+    "patterns": ["jam buka", "jam kerja"],
+    "response": "Jam operasional desa: Senin - Jumat, 08.00 - 15.00"
+  },
+  {
+    "patterns": ["alamat", "lokasi desa"],
+    "response": "Alamat kantor desa: Jl. Raya Desa No. 1"
+  }
+]

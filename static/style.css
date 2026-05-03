@@ -1,0 +1,35 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+}
+
+/* supaya konten dorong footer ke bawah */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+header {
+    background: green;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+footer {
+    background: #eee;
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
